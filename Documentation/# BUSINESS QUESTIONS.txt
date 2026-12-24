@@ -1,0 +1,12 @@
+# BUSINESS QUESTIONS
+
+1. What is the total revenue generated?
+2. Which product categories generate the highest revenue?
+3. Which states have the highest number of customers?
+4. What percentage of orders are delivered late?
+5. Which sellers experience the most delivery delays?
+6. Does late delivery affect customer review scores?
+7. How many customers make repeat purchases?
+8. Which months have the highest order volume?
+9. Which product categories receive the lowest ratings?
+10. How can customer retention be improved?

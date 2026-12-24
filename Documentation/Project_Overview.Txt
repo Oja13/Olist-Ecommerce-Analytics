@@ -1,0 +1,25 @@
+# OLIST E-COMMERCE DATA ANALYSIS
+
+## Project Overview
+Analyzing Brazilian e-commerce data from Olist to understand sales performance, delivery issues, customer satisfaction and customer retention.
+
+## Tools Used
+- Excel – Data understanding and exploration.
+- Python – Data cleaning using Pandas and NumPy.
+- SQL – Business analysis using MySQL.
+- Power BI – Interactive dashboard development.
+
+## Project Objectives
+1. Analyze sales and revenue.
+2. Identify delivery delays.
+3. Understand customer satisfaction.
+4. Analyze repeat customers.
+5. Evaluate seller performance.
+
+## Dashboard Pages
+1. Executive Overview
+2. Delivery Performance
+3. Customer Satisfaction & Retention
+
+## Project Status
+In Progress

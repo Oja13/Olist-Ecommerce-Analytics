@@ -1,0 +1,13 @@
+# KEY BUSINESS INSIGHTS
+
+Insights will be updated after completing SQL analysis and Power BI dashboard development.
+
+Areas of analysis:
+
+1. Sales and Revenue
+2. Delivery Performance
+3. Customer Satisfaction
+4. Customer Retention
+5. Seller Performance
+
+Final business recommendations will be added based on actual analysis results.
